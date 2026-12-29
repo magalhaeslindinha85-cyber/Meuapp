@@ -1,11 +1,4 @@
-name: Gerar APK
-on:
-  push:
-  workflow_dispatch:
-jobs:
-  apk:
-    runs-on: ubuntu-latest
-    steps:
+
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with:
